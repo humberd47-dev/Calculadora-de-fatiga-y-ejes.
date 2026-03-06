@@ -1,0 +1,1 @@
+# Calculadora-de-fatiga-y-ejes.
